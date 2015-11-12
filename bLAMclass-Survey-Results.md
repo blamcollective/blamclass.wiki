@@ -4,6 +4,8 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 
 # Results: Workshops
 ![bLAMclass Workshop Results](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-1-52-09-pm.png)
+*Visualization made with [Raw](http://raw.densitydesign.org/).*
+
 - **Omeka: Open Source/Free Content Management System**: 12 votes
 - **AV Collections: Born-Digital and Analog**: 12 votes
 - **Adobe Photoshop & Bridge for Post Digitization**: 11 votes
@@ -23,6 +25,8 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 
 # Results: Skill Shares
 ![bLAMclass survey results: Skill Shares](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-3-30-08-pm.png)
+*Visualization made with [Raw](http://raw.densitydesign.org/).*
+
 - **Digital Humanities**: 13 votes
 - **Database Creation and/or Customization**: 12 votes
 - **User Experience / Interaction Design / Information Architecture**: 9 votes
@@ -32,6 +36,8 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 
 # Results: Time of Day
 ![bLAMclass results: Time of Day](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-3-35-33-pm.png)
+*Visualization made with [Raw](http://raw.densitydesign.org/).*
+
 - **Weekday at 7p**: 15 votes
 - **Saturdays at 2p**: 11 votes
 - **Saturdays at 11a**: 9 votes
