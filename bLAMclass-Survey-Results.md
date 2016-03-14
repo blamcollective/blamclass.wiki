@@ -16,7 +16,7 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 - **Social Media: Using, Analyzing, and Branding**: 9 votes (40.9%)
 - **Personal Digital Archiving**: 8 votes (36.4%)
 - **Wikipedia Editing**: 8 votes (36.4%)
-- Creating Tutorials with Quicktime and iMovie**: 7 votes (31.8%)
+- **Creating Tutorials with Quicktime and iMovie**: 7 votes (31.8%)
 
 **Recently Added Workshops: [Vote for them](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-QkQrP82ps/viewform) if you're interested!**
 - Content Management System-free website creation with Jekyll and Github
