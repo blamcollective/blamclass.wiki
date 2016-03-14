@@ -24,7 +24,7 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 - Cleaning and preparing data with OpenRefine
 
 # Results: Skill Shares
-![bLAMclass survey results: Skill Shares](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-3-30-08-pm.png)
+![bLAMclass survey results: Skill Shares](https://blamcollective.files.wordpress.com/2016/03/screen-shot-2016-03-14-at-1-10-56-pm.png)
 *Visualization made with [Raw](http://raw.densitydesign.org/).*
 
 - **Digital Humanities**: 15 votes (68.2%)
