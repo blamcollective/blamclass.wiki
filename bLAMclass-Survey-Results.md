@@ -1,22 +1,22 @@
 # bLAMclass Survey
 
-The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-QkQrP82ps/viewform) contains seven questions in a Google Form. Three people filled out a paper survey during the meet up to discuss bLAMclass. As of November 11, 2015, 19 people have filled out the survey. 
+The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-QkQrP82ps/viewform) contains seven questions in a Google Form. Three people filled out a paper survey during the meet up to discuss bLAMclass. As of March 14, 2016, 22 people have filled out the survey. 
 
 # Results: Workshops
 ![bLAMclass Workshop Results](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-1-52-09-pm.png)
 *Visualization made with [Raw](http://raw.densitydesign.org/).*
 
-- **Omeka: Open Source/Free Content Management System**: 12 votes
-- **AV Collections: Born-Digital and Analog**: 12 votes
-- **Adobe Photoshop & Bridge for Post Digitization**: 11 votes
+- **Using Data: Information Visualization**: 13 votes (59.1%)
+- **Omeka: Open Source/Free Content Management System**: 12 votes (54.5%)
+- **AV Collections: Born-Digital and Analog**: 12 votes (54.5%)
+- **Adobe Photoshop & Bridge for Post Digitization**: 12 votes (54.5%) 
 **Note**: After the in-person meet up, Eli Pousson brought up the great idea to also include line command for batch photo editing for those who do not have access to the Adobe Creative Suite. 
-- **Using Data: Information Visualization**: 10 votes
-- **Mapping/GIS**: 10 votes
-- **Conducting Oral Histories**: 8 votes
-- **Personal Digital Archiving**: 8 votes
-- **Wikipedia Editing**: 7 votes
-- **Social Media: Using, Analyzing, and Branding**: 7 votes
-- Creating Tutorials with Quicktime and iMovie**: 5 votes
+- **Conducting Oral Histories**: 12 votes (54.5%)
+- **Mapping/GIS**: 11 votes (50%)
+- **Social Media: Using, Analyzing, and Branding**: 9 votes (40.9%)
+- **Personal Digital Archiving**: 8 votes (36.4%)
+- **Wikipedia Editing**: 8 votes (36.4%)
+- Creating Tutorials with Quicktime and iMovie**: 7 votes (31.8%)
 
 **Recently Added Workshops: [Vote for them](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-QkQrP82ps/viewform) if you're interested!**
 - Content Management System-free website creation with Jekyll and Github
@@ -27,23 +27,23 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 ![bLAMclass survey results: Skill Shares](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-3-30-08-pm.png)
 *Visualization made with [Raw](http://raw.densitydesign.org/).*
 
-- **Digital Humanities**: 13 votes
-- **Database Creation and/or Customization**: 12 votes
-- **User Experience / Interaction Design / Information Architecture**: 9 votes
-- **Social Media**: 7 votes
-- **Linked Data**: 5 votes
-- **Coding**: 5 votes
+- **Digital Humanities**: 15 votes (68.2%)
+- **Database Creation and/or Customization**: 13 votes (59.1%) 
+- **User Experience / Interaction Design / Information Architecture**: 10 votes (45.5%)
+- **Social Media**: 8 votes (36.4%)
+- **Linked Data**: 6 votes (27.3%)
+- **Coding**: 5 votes (22.7%)
 
 # Results: Time of Day
 ![bLAMclass results: Time of Day](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-3-35-33-pm.png)
 *Visualization made with [Raw](http://raw.densitydesign.org/).*
 
-- **Weekday at 7p**: 15 votes
-- **Saturdays at 2p**: 11 votes
-- **Saturdays at 11a**: 9 votes
-- **Sundays at 1p**: 9 votes
-- **Weekdays at 5p**: 6 votes
-- **Weekdays lunch block, 12p-2p**: 5 votes
+- **Weekday at 7p**: 17 votes (77.3%)
+- **Saturdays at 2p**: 13 votes (59.1%)
+- **Saturdays at 11a**: 11 votes (50%)
+- **Sundays at 1p**: 11 votes (50%)
+- **Weekdays at 5p**: 8 votes (36.4%)
+- **Weekdays lunch block, 12p-2p**: 6 votes (27.3%)
 
 # Findings
 - At least one person was unclear about which skill shares they would want to attend. Whether or not they were unclear about what exactly a skill share is is not known. 
