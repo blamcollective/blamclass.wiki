@@ -3,7 +3,7 @@
 The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-QkQrP82ps/viewform) contains seven questions in a Google Form. Three people filled out a paper survey during the meet up to discuss bLAMclass. As of March 14, 2016, 22 people have filled out the survey. 
 
 # Results: Workshops
-![bLAMclass Workshop Results](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-1-52-09-pm.png)
+![bLAMclass Workshop Results](https://blamcollective.files.wordpress.com/2016/03/screen-shot-2016-03-14-at-12-59-04-pm.png)
 *Visualization made with [Raw](http://raw.densitydesign.org/).*
 
 - **Using Data: Information Visualization**: 13 votes (59.1%)
