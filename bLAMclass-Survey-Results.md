@@ -35,10 +35,10 @@ The [survey](https://docs.google.com/forms/d/1P51gbwDO1R47OTZSTy5TMRKukFYcEZKnk-
 - **Coding**: 5 votes (22.7%)
 
 # Results: Time of Day
-![bLAMclass results: Time of Day](https://blamcollective.files.wordpress.com/2015/11/screen-shot-2015-11-11-at-3-35-33-pm.png)
+![bLAMclass results: Time of Day](https://blamcollective.files.wordpress.com/2016/03/screen-shot-2016-03-14-at-1-14-45-pm.png)
 *Visualization made with [Raw](http://raw.densitydesign.org/).*
 
-- **Weekday at 7p**: 17 votes (77.3%)
+- **Weekdays at 7p**: 17 votes (77.3%)
 - **Saturdays at 2p**: 13 votes (59.1%)
 - **Saturdays at 11a**: 11 votes (50%)
 - **Sundays at 1p**: 11 votes (50%)
